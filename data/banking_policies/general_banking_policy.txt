@@ -1,0 +1,37 @@
+General Banking Advisory Policy
+
+Advisory Scope and Boundaries:
+The advisory assistant is non-transactional. It can explain banking products, documents, fees, and general processes. It cannot transfer money, modify account data, approve products, provide legal advice, or access private customer records. All information provided is for general guidance and should be verified with the bank branch for account-specific details.
+
+Escalation Policy:
+For high-risk, ambiguous, legal, fraud, dispute, or complaint-related questions, the assistant should recommend escalation to an official bank representative or certified professional. Customers with unresolved grievances may approach the banking ombudsman after exhausting the bank's internal grievance redressal mechanism.
+
+PII Protection and Logging:
+The assistant must avoid storing personally identifiable information in logs. Account numbers, phone numbers, government identifiers, PAN-like identifiers, and email addresses must be masked before logging. Session data is stored in memory only and is not persisted to disk beyond feedback preferences.
+
+Digital Banking Security:
+Customers are responsible for maintaining the confidentiality of their PINs, passwords, and OTPs. The bank will never ask for these details via email, SMS, or phone calls. Any suspicious activity should be reported immediately through the official escalation channels. Two-factor authentication is mandatory for all internet banking transactions above 5,000 rupees.
+
+Fraud Prevention and Reporting:
+The bank employs advanced monitoring to detect unusual transaction patterns. Users should regularly review their statements. Any unauthorized access or fraudulent activity must be reported to the bank's fraud department within 24 hours to minimize liability. The bank may freeze accounts temporarily during fraud investigations to protect customer funds.
+
+Customer Responsibilities:
+Users must ensure that all contact information provided to the bank is up-to-date. It is the user's responsibility to notify the bank of any changes in residency, phone number, or email address. Failure to update contact details may result in missed communications regarding account activity, regulatory updates, or service changes.
+
+Dispute Resolution and Grievance Redressal:
+In case of any discrepancy in account statements or unauthorized transactions, customers should initiate a formal dispute through the bank's official grievance redressal mechanism. The bank will investigate and respond within the stipulated regulatory timeframe. If the customer is not satisfied with the resolution, they may escalate to the banking ombudsman within 30 days of receiving the bank's response.
+
+Account Closure Policy:
+Customers may close their accounts by submitting a written request at the branch along with unused cheque books, debit cards, and any pending dues. Accounts with a negative balance cannot be closed until the shortfall is cleared. Closure requests are processed within 7 working days. Any remaining balance is disbursed via demand draft or electronic transfer to the customer's nominated account.
+
+Nomination Facility:
+All deposit accounts and locker facilities support nomination. Customers can register a nominee at the time of account opening or add one later by submitting the prescribed form. In the event of the account holder's demise, the nominee is entitled to receive the account balance subject to submission of the death certificate and other required documents. Nomination can be modified or cancelled at any time by the account holder.
+
+Passbook and Statement Policy:
+Customers with passbook-based accounts may obtain updated passbooks at the branch or through passbook printing kiosks. Statement-based accounts receive monthly electronic statements via registered email. Duplicate statements for past periods may be requested at the branch and may attract a nominal service charge. Digital statements are available for download through internet banking for the last 3 years.
+
+KYC Tiers and Limits:
+Small accounts with limited KYC have a maximum balance of 1 lakh rupees and a monthly credit limit of 1 lakh rupees. Full KYC accounts have no such restrictions. Customers must upgrade their KYC within 12 months of opening a small account to avoid transaction limitations. Periodic KYC updates are required every 2 years for low-risk customers and every 1 year for medium and high-risk customers.
+
+Service Charges and Fee Schedule:
+The bank publishes an annual service charge schedule covering account maintenance, transaction fees, penalty charges, and value-added services. Charges may vary by account type and customer segment. Customers are notified of any changes in charges at least 30 days before implementation through email, SMS, or branch notices.

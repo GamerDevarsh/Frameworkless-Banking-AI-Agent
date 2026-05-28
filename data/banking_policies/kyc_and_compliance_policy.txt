@@ -1,0 +1,31 @@
+KYC and Compliance Policy
+
+Know Your Customer Framework:
+The bank follows the Know Your Customer guidelines issued by the Reserve Bank of India. KYC is mandatory for opening any banking product including savings accounts, current accounts, fixed deposits, loans, and credit cards. The KYC process involves verifying the customer's identity, address, and financial profile to prevent fraud, money laundering, and terrorist financing.
+
+KYC Document Requirements:
+Officially valid documents for identity proof include Aadhaar card, passport, driving license, voter ID card, PAN card, and NREGA job card. For address proof, acceptable documents include Aadhaar card, passport, utility bills not older than 3 months, property tax receipt, bank account statement, and registered rent agreement. Photographs must be passport-size and recent. Self-employed applicants must additionally provide business registration documents and GST certificate.
+
+KYC Risk Categorization:
+Customers are categorized into low, medium, and high-risk categories based on their profile, transaction pattern, and source of funds. Low-risk customers include salaried individuals with regular income and government employees. Medium-risk customers include self-employed professionals and business owners. High-risk customers include non-resident Indians, politically exposed persons, and customers with complex ownership structures. The risk category determines the frequency of periodic KYC updates and the level of due diligence applied.
+
+Periodic KYC Updates:
+Low-risk customers must update their KYC every 10 years. Medium-risk customers must update every 8 years. High-risk customers must update every 2 years. KYC updates can be completed at the branch, through video KYC, or by submitting updated documents online. Customers who fail to update their KYC within the stipulated period may face restrictions on transactions including debit freezes and account closure.
+
+Aadhaar-PAN Linking:
+As per government regulations, Aadhaar and PAN must be linked for all banking customers. Failure to link Aadhaar with PAN may result in the PAN becoming inoperative, which affects tax deduction at source rates and filing of income tax returns. Customers can link Aadhaar with PAN through the bank branch, internet banking, or the income tax department's online portal. The linking process requires the customer's Aadhaar number, PAN number, and OTP verification.
+
+CKYC Registry:
+The bank submits customer KYC records to the Central KYC Registry maintained by CERSAI. CKYC enables customers to use a single KYC record across multiple financial institutions. Upon successful registration, customers receive a 14-digit CKYC number. When opening a new account with any financial institution, customers can provide their CKYC number instead of submitting fresh KYC documents.
+
+FATCA and CRS Compliance:
+The bank complies with the Foreign Account Tax Compliance Act and the Common Reporting Standard. Customers must declare their tax residency status at the time of account opening and update any changes. Non-resident and foreign tax resident customers must provide additional documentation including self-certification forms, tax identification numbers, and country of tax residence. The bank reports account information of foreign tax residents to the appropriate tax authorities as per international agreements.
+
+Simplified KYC for Small Accounts:
+Customers who cannot provide full KYC documents may open small accounts with simplified KYC using a self-attested photograph and a declaration. Small accounts have a maximum balance of 1 lakh rupees, a maximum monthly credit of 1 lakh rupees, and a maximum annual credit of 5 lakh rupees. Small accounts must be converted to regular accounts with full KYC within 12 months of opening. Failure to do so results in the account being frozen for credits while allowing debits.
+
+Video KYC Process:
+The bank offers video-based KYC for customers who cannot visit a branch physically. The video KYC session is conducted by a trained bank official and requires the customer to present original KYC documents on camera. The session is recorded and stored securely. Video KYC is available for savings account opening, credit card applications, and loan processing. The customer must be physically located in India during the video KYC session and have a stable internet connection.
+
+Anti-Money Laundering Measures:
+The bank monitors all transactions for suspicious activity patterns including structuring, layering, and integration techniques. Transactions above 10 lakh rupees in cash and above 50 lakh rupees in electronic transfers are reported to the Financial Intelligence Unit. The bank maintains records of all transactions for a minimum of 5 years. Customers may be asked to provide source of funds documentation for large or unusual transactions. Failure to provide satisfactory documentation may result in account restriction or closure.

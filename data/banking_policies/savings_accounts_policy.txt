@@ -1,0 +1,31 @@
+Savings Accounts Policy
+
+Account Types and Features:
+The bank offers multiple savings account variants to suit different customer needs. Regular savings accounts require a minimum average monthly balance of 5,000 rupees. Salary accounts are offered through employer tie-ups with zero minimum balance requirements. Senior citizen savings accounts offer additional benefits including higher interest rates and free cheque books. Zero-balance accounts are available under government financial inclusion programs with limited transaction facilities.
+
+Minimum Balance Requirements:
+The minimum average monthly balance for regular savings accounts is 5,000 rupees in metro and urban branches and 2,500 rupees in semi-urban and rural branches. Non-maintenance of the minimum balance attracts a penalty charge of 500 rupees plus applicable taxes per month. The penalty is capped at the amount of the shortfall. Customers are notified via SMS when their balance falls below the minimum threshold.
+
+Interest Calculation and Crediting:
+Interest on savings accounts is calculated on the daily closing balance and credited to the account quarterly at the end of March, June, September, and December. The current interest rate is 3 percent per annum for regular accounts and 3.5 percent per annum for senior citizen accounts. Interest rates are subject to revision based on RBI guidelines and the bank's internal asset-liability management policy. Interest earned is subject to TDS if the annual interest exceeds 40,000 rupees for regular customers and 50,000 rupees for senior citizens.
+
+Overdraft Facility:
+An overdraft facility may be offered to savings account holders who maintain a satisfactory account history of at least 12 months. The overdraft limit is typically up to 2 times the average monthly balance, subject to a maximum of 1 lakh rupees. Interest on the overdraft amount is charged at 12 percent per annum on a daily reducing balance basis. Overdraft accounts must be regularized within 90 days or classified as non-performing assets.
+
+Dormant and Inoperative Accounts:
+A savings account is classified as dormant if there are no customer-initiated transactions for a period of 24 months. Dormant accounts cannot be used for electronic transfers, cheque payments, or debit card transactions. To reactivate a dormant account, the customer must visit the branch with valid KYC documents and submit a reactivation request. Accounts dormant for more than 10 years are transferred to the Depositor Education and Awareness Fund maintained by the RBI.
+
+Nomination and Succession:
+All savings accounts support nomination. A single nominee can be registered per account. In the event of the account holder's demise, the nominee receives the account balance upon submission of the death certificate and identity proof. For joint accounts, the survivor operates the account unless the "either or survivor" mandate is modified. If no nominee is registered, the legal heir must provide a succession certificate or probate of will to claim the balance.
+
+Debit Card and ATM Services:
+Savings account holders receive a RuPay or Visa debit card linked to their account. The daily ATM withdrawal limit is 50,000 rupees and the daily point-of-sale transaction limit is 2 lakh rupees. Customers can modify these limits through internet banking or by visiting the branch. A replacement fee of 300 rupees plus taxes is charged for lost or damaged cards. Debit cards are blocked immediately upon reporting loss to prevent unauthorized usage.
+
+Internet and Mobile Banking:
+Savings account holders are eligible for internet banking and mobile banking services upon registration. Internet banking allows fund transfers, bill payments, fixed deposit creation, and account statement downloads. Mobile banking supports UPI payments, balance enquiry, mini statements, and fund transfers. Transaction limits for internet banking range from 1 lakh to 10 lakh rupees per day depending on the authentication method. Two-factor authentication using OTP is mandatory for all fund transfers.
+
+Account Statement and Passbook:
+Customers receive monthly electronic statements via registered email. Physical passbooks are available at the branch upon request. Duplicate statements for past periods can be downloaded through internet banking for the last 3 years or requested at the branch for older periods. A nominal charge of 50 rupees per statement applies for physical copies beyond the free quarterly allotment.
+
+Joint Account Operations:
+Savings accounts can be opened jointly by two or more individuals. The operating mandate can be set as "either or survivor", "jointly", or "former or survivor". The mandate determines how transactions are authorized. Changes to the operating mandate require all account holders to be present at the branch with valid identification. In the event of death of a joint account holder, the survivor operates the account as per the original mandate.

@@ -1,0 +1,31 @@
+Fixed Deposits Policy
+
+Fixed Deposit Overview:
+Fixed deposits offer a guaranteed return on investment with a predetermined interest rate for a fixed tenure. The bank accepts deposits ranging from a minimum of 1,000 rupees to any upper limit. Fixed deposits are suitable for customers seeking stable returns with low risk. Deposits can be opened at the branch, through internet banking, or via the mobile banking application.
+
+Tenure Options:
+Fixed deposits are available for tenures ranging from 7 days to 10 years. Common tenure options include 7 days, 14 days, 21 days, 28 days, 45 days, 6 months, 9 months, 1 year, 2 years, 3 years, 5 years, and 10 years. The interest rate varies by tenure, with longer tenures generally offering higher rates. Customers can choose the tenure that aligns with their financial goals and liquidity requirements.
+
+Interest Rates and Senior Citizen Benefits:
+The bank offers competitive interest rates on fixed deposits, revised periodically based on market conditions. Senior citizens aged 60 years and above receive an additional interest rate benefit of 0.50 percent per annum over the applicable card rate. This benefit is applicable to all tenure options and is automatically applied when the customer's date of birth confirms eligibility. Super senior citizens aged 80 years and above may receive an additional 0.10 percent benefit on select tenures.
+
+Interest Payout Options:
+Customers can choose between cumulative and non-cumulative interest payout options. Under the cumulative option, interest is compounded quarterly and paid at maturity along with the principal. Under the non-cumulative option, interest is paid out monthly, quarterly, half-yearly, or annually as per the customer's preference. Non-cumulative deposits are suitable for retirees and customers seeking regular income.
+
+Tax Deduction at Source:
+Interest earned on fixed deposits is subject to tax deduction at source if the total interest from all deposits with the bank exceeds 40,000 rupees in a financial year for regular customers and 50,000 rupees for senior citizens. TDS is deducted at the rate of 10 percent if the customer's PAN is linked to the account. If PAN is not provided, TDS is deducted at 20 percent. Customers can submit Form 15G or Form 15H to avoid TDS if their total income is below the taxable limit.
+
+Premature Withdrawal:
+Fixed deposits can be withdrawn before maturity by submitting a request at the branch or through internet banking for deposits opened online. A premature withdrawal penalty of 0.50 percent to 1 percent is deducted from the applicable interest rate. The penalty varies based on the deposit amount and the tenure completed. For deposits below 5 lakh rupees with less than 1 year tenure, the penalty is 0.50 percent. For deposits above 5 lakh rupees, the penalty is 1 percent. Tax savings fixed deposits under section 80C cannot be withdrawn before the 5-year lock-in period.
+
+Auto-Renewal Facility:
+Fixed deposits can be set to auto-renew upon maturity. The deposit is renewed for the same tenure at the prevailing interest rate on the date of maturity. Customers can opt out of auto-renewal by providing instructions before maturity. If no instructions are received, the deposit auto-renews by default. The maturity amount, including accrued interest, becomes the new principal for the renewed deposit. Customers are notified via SMS and email 30 days before maturity.
+
+Loan Against Fixed Deposit:
+Customers can avail a loan against their fixed deposit up to 90 percent of the deposit value. The interest rate on the loan is typically 1 percent to 2 percent above the fixed deposit rate. The loan tenure cannot exceed the remaining tenure of the fixed deposit. If the loan is not repaid by the FD maturity date, the bank may encash the deposit to recover the outstanding amount. This facility is available for deposits above 25,000 rupees with a minimum tenure of 6 months.
+
+Nomination and Transmission:
+Fixed deposits support nomination. The nominee is entitled to receive the maturity proceeds in the event of the depositor's demise. For joint fixed deposits, the survivor receives the proceeds. In the absence of a nominee, the legal heir must provide a succession certificate, probate of will, or letter of administration to claim the deposit. Transmission of fixed deposits is processed within 15 working days of receiving complete documentation.
+
+Tax Saving Fixed Deposits:
+Tax saving fixed deposits under section 80C of the Income Tax Act have a mandatory lock-in period of 5 years. The maximum investment eligible for tax deduction is 1.5 lakh rupees per financial year. These deposits do not allow premature withdrawal or loan against deposit during the lock-in period. Interest earned is fully taxable. Only one tax saving FD can be opened per PAN per financial year.
